@@ -32,7 +32,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Generate stats card
         uses: stats-organization/github-readme-stats-action@v2
@@ -43,7 +43,7 @@ jobs:
           token: ${{ github.token }}
 
       - name: Commit cards
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: Updated github stats by readme-tools
           commit_user_name: github-actions[bot]
@@ -98,7 +98,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Use Node.js 20
         uses: actions/setup-node@v6
