@@ -100,11 +100,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Use Node.js 20
+      - name: Use Node.js
         uses: actions/setup-node@v6
         with:
-          # Examples: 20, 18.19, >=16.20.2, lts/Iron, lts/Hydrogen, *, latest, current, node
-          # Ref: https://github.com/actions/setup-node#supported-version-syntax
           node-version: "26"
       - name: Cache NPM dependencies
         uses: actions/cache@v5
